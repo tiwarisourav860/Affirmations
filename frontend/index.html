@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Affirmations</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <nav class="navbar">
+                <a href="/" class="logo">Affirmations</a>
+                <div class="nav-links" id="auth-buttons">
+                    <a href="/login/">Login</a>
+                    <a href="/signup/" class="get-started-btn">Get Started</a>
+                </div>
+                <div class="nav-links" id="user-nav" style="display: none;">
+                    <span id="username-display"></span>
+                    <button id="logout-btn">Logout</button>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section id="hero-section">
+                <h1 class="main-title">Start Your Day with Positivity</h1>
+                <p class="description">A fresh quote for a fresh start. Create your own or explore our collection.</p>
+                <div id="quote-generator">
+                    <p id="affirmation-text" class="quote-text"></p>
+                    <button id="new-affirmation-btn">Get a New Quote</button>
+                </div>
+            </section>
+
+            <section id="how-it-works" class="section">
+                <h2 class="section-title">How It Works</h2>
+                <div class="steps-container">
+                    <div class="step">
+                        <h3>1. Sign Up</h3>
+                        <p>Create a free account in seconds to save and manage your personal quotes.</p>
+                    </div>
+                    <div class="step">
+                        <h3>2. Explore Quotes</h3>
+                        <p>Browse thousands of quotes in different languages and add your favorites to your list.</p>
+                    </div>
+                    <div class="step">
+                        <h3>3. Daily Dose</h3>
+                        <p>Log in every day for a fresh, inspiring quote from your personal collection.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="preloaded-quotes-section" class="section">
+                <h2 class="section-title">Explore Quotes</h2>
+                <div class="controls-container">
+                    <div class="search-box">
+                        <input type="text" id="quote-search-input" placeholder="Search by keyword...">
+                    </div>
+                    <div class="language-filter">
+                        <label for="language-select">Language:</label>
+                        <select id="language-select"></select>
+                    </div>
+                </div>
+                <div id="preloaded-quotes-list" class="quotes-grid"></div>
+            </section>
+            
+            <section id="admin-panel" class="section" style="display: none;">
+                <h2 class="section-title">My Personal Affirmations</h2>
+                <form id="affirmation-form" class="quote-form">
+                    <input type="hidden" id="affirmation-id">
+                    <textarea id="affirmation-input" placeholder="Type a new affirmation..." required></textarea>
+                    <button type="submit" id="submit-btn">Add Affirmation</button>
+                </form>
+                <div id="affirmations-list" class="quotes-grid"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Daily Affirmations. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="/static/script.js"></script>
+    <script src="/static/auth.js"></script>
+</body>
+</html>
